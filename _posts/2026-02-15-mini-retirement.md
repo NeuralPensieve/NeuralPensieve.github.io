@@ -1,5 +1,9 @@
 # Mini-Retirement: Or, How I Learned to Stop Grinding and Took Two Years Off
 
+<div style="text-align: center; margin-bottom: 2em;">
+    <img src="/img/mini-retirement/DSC02483.jpeg" alt="" style="width: 100%;"><figurecaption>Sunrise over Mt. Bromo, Java, Indonesia</figurecaption>
+</div>
+
 TLDR; I spent two years not working. Not because I was laid off, not because I was burned out, but because I decided to take a chunk of my retirement now instead of waiting until I'm 65. And it was the best decision I made.
 
 The idea came from Tim Ferriss's *The 4-Hour Workweek*, which I'd read back in 2019. Like *Inception*, it lodged itself in my mind and took root. The premise was radical: instead of working when young and retiring when old, what if you redistributed those retirement years throughout your life? What if you could travel, learn, and explore while you're still young and energetic—not when you're too old to hike volcanoes or snorkel for hours?
